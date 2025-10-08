@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alashraf-electronics.com/sitemap.xml
